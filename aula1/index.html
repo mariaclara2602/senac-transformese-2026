@@ -1,0 +1,136 @@
+<h1>
+
+    Olá, mundo
+
+</h1>
+
+<h2>
+
+    Isso é uma mentira
+
+</h2>
+
+<p>
+
+    Esse é o primeiro site da Maria
+
+</P>
+
+<h2>
+    
+    Isso é uma verdade
+
+</h2>
+
+<p>
+    
+    <i>Deus</i> <b>existe</b>
+
+</p>
+
+<h2>
+    
+    Esse é o meu parágrafo de duas linhas
+
+</h2>
+
+<p>
+    
+    Essa é a primeira linha
+    
+<br>
+
+    Essa é a segunda linha
+
+</p>
+
+<h2>
+    
+    Meu formulário
+
+</h2>
+
+<p>
+    
+    Preencha as informações abaixo
+
+</p>
+
+<form 
+    id = "formRegister">
+
+    Nome: 
+        <input 
+            id = "idName"
+            type = "text" 
+            placeholder = "Digite seu nome completo" />
+
+    <br>
+
+    E-mail: 
+        <input
+            id = "idEmail" 
+            type = "email" 
+            placeholder = "Digite o seu melhor email" />
+
+    <br>
+
+    Senha: 
+        <input 
+            id = "idPassword"
+            type = "password" 
+            placeholder = "Letra maiúscula e números" />
+
+    <br>
+
+    Data de nascimento: 
+        <input 
+            id = "idDate"
+            type = "date" />
+
+    <button 
+        type = "submit">
+
+        Salvar
+
+    </button>
+
+</form>
+
+<h2>
+
+Resposta
+
+</h2>
+
+<pre id = "pResponse"> </pre> 
+
+
+<script>
+//Document é a página toda
+//Get = pegar
+
+    var formR = document.getElementById("formRegister")
+
+//Adicionando escutar o evento
+    formR.addEventListener("submit", (e)=>{ //e é o parâmetro do evento
+
+        e.preventDefault() //Impede atualizar a tela
+
+        let name = document.getElementById("idName").value
+        let email = document.getElementById("idEmail").value
+        let password = document.getElementById("idPassword").value
+        let date = document.getElementById("idDate").value
+
+        const user = {
+            Nome: name,
+            Email: email,
+            Senha: password,
+            Nascimento: date
+        }
+
+        let response = document.getElementById("pResponse")
+        response.innerHTML = JSON.stringify(user, null, 4);
+})
+
+</script>

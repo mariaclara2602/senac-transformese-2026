@@ -1,0 +1,72 @@
+<a href="index.html">Voltar</a>
+<h2>Meu formulário</h2>
+
+<p>Preencha as informações abaixo</p>
+
+<form id="formRegister">
+
+    Nome:
+    <input id="idName" type="text" placeholder="Digite seu nome completo" />
+
+    <br>
+
+    E-mail:
+    <input id="idEmail" type="email" placeholder="Digite o seu melhor email" />
+
+    <br>
+
+    Senha:
+    <input id="idPass" type="password" placeholder="Letra maiúscula e números" />
+
+    <br>
+
+    Data de nascimento:
+    <input id="idDate" type="date" />
+
+    <button type="submit">
+
+        Salvar
+
+    </button>
+
+</form>
+
+<h2>
+
+    Resposta
+
+</h2>
+
+<pre id="pResponse"> </pre>
+
+
+<script>
+    //Document é a página toda
+    //Get = pegar
+    var users = []
+    var formR = document.getElementById("formRegister")
+
+    //Adicionando escutar o evento
+    formR.addEventListener("submit", (e) => { //e é o parâmetro do evento
+
+        e.preventDefault() //Impede atualizar a tela
+
+        let name = document.getElementById("idName").value
+        let email = document.getElementById("idEmail").value
+        let pass = document.getElementById("idPass").value
+        let birth = document.getElementById("idDate").value
+
+        const user = {
+            Nome: name,
+            Email: email,
+            Senha: pass,
+            Nascimento: birth
+        }
+
+        users.push(user)
+
+        let response = document.getElementById("pResponse")
+        response.innerHTML = JSON.stringify(users, null, 4);
+    })
+
+</script>

@@ -1,0 +1,214 @@
+/*para abrir a página da aula clicar no index com o botão direiro e selecionar OPEN WITH LIVE SEVER*/
+body{
+    background-color: #d6a3ff;
+
+    font-family: "Roboto", sans-serif; 
+    font-optical-sizing: auto;
+    font-weight: 400;                 /*weight é o peso da fonte negrito*/
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+
+    margin: 0;
+
+    color: #000000;
+}
+
+h2{
+    color: #333333;
+}
+
+p{ 
+    color: #020c46;
+}
+
+a{
+    color:#510053;
+    text-decoration: none;
+}
+
+section{
+    /*T R B L   margin: 0 5% 50px 5%;   */
+    /* y x    margin: 50px 0px ;            */
+    /*largura e altura  ALL    padding: 50px;*/
+}
+
+#about{                         /* # significa que é um id*/
+    background-color: #c484f0;
+}   
+
+.max-w-lg{                            /*. é uma classe*/             /* max- maximo w-largura lg-   */
+    max-width:  800px;
+}                                       
+
+.mx-auto{
+    margin-left: auto; 
+    margin-right: auto;
+}
+
+
+.py-2{
+    padding-top: 4px;
+    padding-top: 4px;
+}
+
+.py-3{
+    padding-top: 8px;
+    padding-top: 8px;
+}
+
+.py-4{
+    padding-top: 16px;
+    padding-top: 16px;
+}
+
+.py-5{
+    padding-top: 32px;
+    padding-top: 32px;
+}
+
+
+.px-2{
+    padding-left:  4px;
+    padding-right: 4px;
+}
+
+.px-4{
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+
+.p-2{
+    padding: 4px;
+}
+
+.bg-blue{                       /* bg - background */
+    background-color:#6876ee;
+}
+
+.text-white{
+    color: #ffffff;
+}
+
+/*M é margen externa e  P é margem interna*/
+
+.rounded{                                                      /* rounded é deixar mais redondo */
+    border-radius: 4px;
+}
+    
+.rounded-md{                                                    
+    border-radius: 6px;
+}
+
+.rounded-lg{                                                    
+    border-radius: 8px;
+}
+
+.rounded-xl{                                                    
+    border-radius: 12px;
+}
+
+.rounded-full{                                                    
+    border-radius: 9999px;
+}
+
+.flex{
+    display: flex;
+}
+
+.gap-2{
+    gap:8px;
+}
+.gap-4{
+    gap:16px;
+}
+.gap-8{
+    gap:32px;
+}
+
+.items-center{
+    align-items: center;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.text-right{
+    text-align: right;
+}
+
+.text-justify{
+    text-align: justify;
+}
+
+
+.ml-auto{
+    margin-left: auto;
+}
+
+.mx-4{
+    margin-left: 16px; 
+    margin-right: 16px;
+}
+
+.mr-2{
+    margin-right: 4px;
+}
+
+.mr-5{
+    margin-right: 32px;
+}
+
+
+/*tailwind css documentation*/
+.shadow{
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 1);
+    -webkit-box-shadow: 0 1px 3px rgba(0, 0, 0, 1)
+}
+
+.shadow-md{
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 1);
+    -webkit-box-shadow: 0 4px 6px rgba(0, 0, 0, 1)
+}
+
+.shadow-lg{
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 1);
+    -webkit-box-shadow: 0 10px 15px rgba(0, 0, 0, 1)
+}
+
+.bg-white{  
+    background-color: #ffff;
+}
+
+.bg-pink{  
+    background-color: #e4c8f7;
+}
+
+.botton-0{
+    botton: 0;
+}
+
+.left-0{
+    left: 0;
+}
+
+.top-0{
+    top: 0;
+}
+
+.rigth-0{
+    rigth: 0;
+}
+
+.absolute-0{
+    absolute: 0;
+}
+
+.fixed{
+    position: absolute;
+}
+
+.w-full{
+    width: 100%;
+}
