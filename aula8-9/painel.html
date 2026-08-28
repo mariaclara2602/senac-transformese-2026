@@ -15,48 +15,56 @@
 
 <body>
     <div class="text-center">
-<h2 id= "Bemvindo"></h2>
+        <h2 id="Bemvindo"></h2>
 
-<h2>Meu formulário</h2>
+        <div class="h-full flex">
+            <div id="modalRegister" class="fixed p-5 bg-about rounded-lg shadow-md column hidden">
+                <h2>Cadastre um novo usuário</h2>
+                <p>Preencha as informações abaixo</p>
 
-<p>Preencha as informações abaixo:</p>
+                <h2>Meu formulário</h2>
 
-<form id="formRegister">
+                <p>Preencha as informações abaixo:</p>
 
-    Nome:
-    <input id="idName" type="text" placeholder="Digite seu nome completo"/>
+                <form id="formRegister">
 
-    <br>
+                    Nome:
+                    <input id="idName" type="text" placeholder="Digite seu nome completo" />
 
-    E-mail:
-    <input id="idEmail" type="email" placeholder="Digite o seu melhor email" />
+                    <br>
 
-    <br>
+                    E-mail:
+                    <input id="idEmail" type="email" placeholder="Digite o seu melhor email" />
 
-    Senha:
-    <input id="idPass" type="password" placeholder="Letra maiúscula e números" />
+                    <br>
 
-    <br>
+                    Senha:
+                    <input id="idPass" type="password" placeholder="Letra maiúscula e números" />
 
-    Data de nascimento:
-    <input id="idDate" type="date" /><article class="mb-2"> </article><br>
+                    <br>
 
-
-    <button type="submit" class= "py-2 px-4 bg-primary hover: shadow-inner text-white rounded shadow">Salvar</button>
-
-</form>
-
-<h2>
-
-    Resposta
-
-</h2>
-
-<pre id="todosUsuarios"></pre>
+                    Data de nascimento:
+                    <input id="idDate" type="date" />
+                    <article class="mb-2"> </article><br>
 
 
-<script src="user.js">
-</script> 
-</div>
+                    <button type="submit"
+                        class="py-2 px-4 bg-primary hover: shadow-inner text-white rounded shadow">Salvar</button>
+
+                </form>
+            </div>
+            <h2>
+
+                Resposta
+
+            </h2>
+
+            <pre id="todosUsuarios"></pre>
+        </div>
+        <a id="addUser" class="rounded-full bg-primary text-white px-4 py-3 fixed bottom-0 right-0"> + </a>
+
+        <script src="user.js"></script>
+        <script src="painel.js"></script>
 </body>
+
 </html>

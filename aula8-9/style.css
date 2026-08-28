@@ -713,6 +713,14 @@ a {
   display: block;
 }
 
+.column{
+  flex-direction: column;
+}
+
+.hidden{
+   display:none;
+}
+
 .flex {
   display: flex;
 }
